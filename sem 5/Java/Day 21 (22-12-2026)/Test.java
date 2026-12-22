@@ -5,7 +5,14 @@ public class Test {
 		String s="abc";
 		System.out.println(s.length());
 		System.out.println();
-		System.out.println(s.charAt(3)); //StringIndexOutOfBoundsException
+		try {
+			System.out.println(s.charAt(3)); //StringIndexOutOfBoundsException
+		}
+		catch(StringIndexOutOfBoundsException e) {
+			System.out.println("Index out of range");
+		}
+		finally {
+			System.out.println("Programe Completed");
+		}
 	}
-
 }
