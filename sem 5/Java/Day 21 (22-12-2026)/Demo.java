@@ -6,7 +6,7 @@ public class Demo {
         int b = 0;
 
         System.out.println("Program Start");
-        System.out.println(a/b);
+        System.out.println(a/b); // ArithmeticExceptionError
         System.out.println("Program ends");
     }
 }
