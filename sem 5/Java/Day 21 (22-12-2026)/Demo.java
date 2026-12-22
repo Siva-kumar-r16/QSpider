@@ -5,12 +5,8 @@ public class Demo {
         int a = 10;
         int b = 0;
 
-        try {
-            System.out.println(a / b);
-        } 
-        
-        catch (ArithmeticException e) {
-            System.out.println("Cannot divide by zero: " + e.getMessage());
-        }
+        System.out.println("Program Start");
+        System.out.println(a/b);
+        System.out.println("Program ends");
     }
 }
